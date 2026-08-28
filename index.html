@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A glossy 3D SpaceX overview covering reusable rockets, Dragon, Starship, Starlink, and major milestones."
+    />
+    <title>SpaceX | 3D Mission Overview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="SpaceX overview home">
+          <span class="brand-mark"></span>
+          <span>SPACEX</span>
+        </a>
+        <nav class="nav-links" aria-label="Page sections">
+          <a href="#vehicles">Vehicles</a>
+          <a href="#timeline">Timeline</a>
+          <a href="#network">Starlink</a>
+          <a href="#missions">Missions</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-label="SpaceX 3D hero">
+          <canvas id="space-scene" aria-hidden="true"></canvas>
+          <div class="hero-copy">
+            <p class="eyebrow">Reusable launch systems • Crew transport • Global connectivity</p>
+            <h1>SpaceX</h1>
+            <p class="lede">
+              A glossy 3D brief on the company that reshaped orbital launch with Falcon,
+              Dragon, Starship, and the Starlink satellite network.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#vehicles">Explore Fleet</a>
+              <a class="button secondary" href="#timeline">View Milestones</a>
+            </div>
+          </div>
+          <div class="stats-panel" aria-label="SpaceX quick statistics">
+            <div>
+              <strong>2002</strong>
+              <span>Founded</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>Core segments</span>
+            </div>
+            <div>
+              <strong>100+</strong>
+              <span>Starship ton class</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="overview section-band">
+          <div class="section-heading">
+            <p class="eyebrow">Operating model</p>
+            <h2>From launch provider to orbital infrastructure company</h2>
+          </div>
+          <div class="overview-grid">
+            <article>
+              <h3>Space</h3>
+              <p>
+                Falcon 9, Falcon Heavy, Starship, and Dragon support commercial,
+                NASA, defense, cargo, and crewed missions.
+              </p>
+            </article>
+            <article>
+              <h3>Connectivity</h3>
+              <p>
+                Starlink extends broadband service through a low Earth orbit satellite
+                constellation and supports Starshield defense applications.
+              </p>
+            </article>
+            <article>
+              <h3>Scale</h3>
+              <p>
+                Reuse, vertical integration, and rapid launch cadence define the
+                company’s economics and technical identity.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="vehicles" class="vehicles">
+          <div class="section-heading">
+            <p class="eyebrow">Launch architecture</p>
+            <h2>Vehicles built for cadence, recovery, and heavier payloads</h2>
+          </div>
+          <div class="vehicle-grid">
+            <article class="vehicle-card">
+              <div class="vehicle-visual falcon9"></div>
+              <h3>Falcon 9</h3>
+              <p>Reusable orbital-class booster supporting frequent commercial and government launches.</p>
+            </article>
+            <article class="vehicle-card">
+              <div class="vehicle-visual dragon"></div>
+              <h3>Dragon</h3>
+              <p>Cargo and crew capsule used for station resupply and human spaceflight missions.</p>
+            </article>
+            <article class="vehicle-card">
+              <div class="vehicle-visual starship"></div>
+              <h3>Starship</h3>
+              <p>Fully reusable super-heavy system aimed at Moon, Mars, and high-mass transport.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="timeline" class="timeline section-band">
+          <div class="section-heading">
+            <p class="eyebrow">Milestones</p>
+            <h2>Key points from the pasted reference</h2>
+          </div>
+          <div class="timeline-list">
+            <div><span>2002</span><p>Elon Musk founds SpaceX to reduce launch costs and expand access to space.</p></div>
+            <div><span>2008</span><p>Falcon 1 reaches orbit after early failures, proving a private liquid-fueled rocket.</p></div>
+            <div><span>2012</span><p>Dragon becomes the first commercial spacecraft to berth with the ISS.</p></div>
+            <div><span>2015</span><p>Falcon 9 completes the first successful landing of an orbital-class first stage.</p></div>
+            <div><span>2017</span><p>A previously flown Falcon 9 booster launches again on an orbital mission.</p></div>
+            <div><span>2020</span><p>Crew Dragon carries NASA astronauts to the ISS from U.S. soil.</p></div>
+            <div><span>2024</span><p>Polaris Dawn features the first private spacewalk.</p></div>
+          </div>
+        </section>
+
+        <section id="network" class="network">
+          <div class="network-copy">
+            <p class="eyebrow">Starlink</p>
+            <h2>A satellite network built as a business engine</h2>
+            <p>
+              Starlink shifted SpaceX from launch services alone toward recurring
+              connectivity revenue, with Starshield extending the platform into
+              military and government use cases.
+            </p>
+          </div>
+          <div class="orbit-map" aria-label="Stylized Starlink constellation">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </section>
+
+        <section id="missions" class="missions section-band">
+          <div class="section-heading">
+            <p class="eyebrow">Customers and missions</p>
+            <h2>Commercial, civil, and national security launch work</h2>
+          </div>
+          <div class="mission-strip">
+            <span>NASA</span>
+            <span>U.S. Space Force</span>
+            <span>National Reconnaissance Office</span>
+            <span>Commercial satellite operators</span>
+            <span>Private astronaut missions</span>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>Static GitHub-ready 3D website generated from the pasted SpaceX reference.</p>
+      </footer>
+    </div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.165.0/build/three.module.js"
+        }
+      }
+    </script>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
